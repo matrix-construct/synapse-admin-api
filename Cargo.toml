@@ -19,7 +19,7 @@ shared-secret-registration-mac = ["dep:hex", "dep:hmac", "dep:sha1"]
 [dependencies]
 hex = { version = "0.4.3", optional = true }
 hmac = { version = "0.12.1", optional = true }
-ruma = { version = "0.18.0", git = "https://github.com/matrix-construct/ruma", rev = "e89deeccb2bee24c47eb2ad24824969ef27e2208", features = ["api", "events"] }
+ruma = { version = "0.18.0", git = "https://github.com/matrix-construct/ruma", rev = "72bbb681cac49839827f3e56a79e299e8d5d76ac", features = ["api", "events"] }
 serde = { version = "1.0.118", features = ["derive"] }
 sha1 = { version = "0.10.1", optional = true }
 
